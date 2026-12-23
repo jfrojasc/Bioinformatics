@@ -15,10 +15,10 @@ an update*.
 ## Contents
 
 **[Machine Learning, M0.163 - ML](machine-learning/)**
-Supervised learning implementations with worked reports: k-nearest
+[Supervised learning implementations with worked reports: k-nearest
 neighbours, naive Bayes, artificial neural networks and support vector
 machines. Includes dynamic reporting in R Markdown and three assessed
-assignments.
+assignments.]
 
 **[Multivariate Analysis, M0.165 - AM](multivariate-analysis/)**
 [Methods covered — e.g. principal component analysis, clustering,

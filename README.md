@@ -1,32 +1,10 @@
-# Bioinformatics Master
+# MSc Bioinformatics and Biostatistics — coursework
 
-Homework from the Open University of Catalonia in the Master of Bioinformatics and Biostatistics (Graduated 2021)
+Reports and analyses from the MSc in Bioinformatics and Biostatistics,
+Universitat Oberta de Catalunya and Universitat de Barcelona (completed 2021).
+Work in R, R Markdown and Python.
 
-1 St Semester:
-
-M0.151 - HPIB 
-
-M0.153 - SAD
-
-M0.155 - IE
-
-2 nd Semester:
-
-M0.152 - PPB (Python) 
-
-M0.154 - GC
-
-M0.156 - RMM
-
-3 rd  Semester:
-
-M0.157 - ADO
-
-M0.163 - ML
-
-M0.165 - AM
-
-4 th Semester:
-
-M0.167 - TFM
-
+Elective coursework was concentrated in the data science and scientific
+computing tracks. Having trained as a biologist, I used the programme to
+build the computational and statistical side rather than repeat existing
+biological background.
